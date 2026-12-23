@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "omniopt",
+  "version": "${version}",
+  "name": "OmniOpt",
+  "description": "Aggressive low-end Fabric 1.21.11 optimization mod with entity/particle culling, AFK FPS limiting, and memory cleanup.",
+  "authors": ["OmniOpt"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.omniopt.OmniOptClient"
+    ]
+  },
+  "mixins": [
+    "mixins.omniopt.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
