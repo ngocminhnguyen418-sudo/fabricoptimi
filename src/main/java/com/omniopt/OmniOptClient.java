@@ -20,7 +20,7 @@ public class OmniOptClient implements ClientModInitializer {
                 "key.omniopt.config",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_O,
-                "category.omniopt"
+                KeyBinding.Category.MISC
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
